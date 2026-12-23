@@ -1,0 +1,5 @@
+*.exe
+*.o
+*.out
+library
+library_data.txt
